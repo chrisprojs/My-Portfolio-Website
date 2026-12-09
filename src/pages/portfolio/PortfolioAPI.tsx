@@ -24,9 +24,10 @@ const portfolioImageRoot = './portfolio-image';
 
 const customSortOrder = [
   "Vehicle Management System",
-  "Moladin Marketplace",
+  "AI Stop Location Analysis",
   "Franchiso 2",
   "Eksotika Prima Rub Oil Supplier Website",
+  "Moladin Marketplace",
   "Rumah123.com",
   'AI ATS Resume Checker',
   "The Heroes API",

@@ -15,12 +15,13 @@ export const WorkExperienceList = [
     duration: "September 2025 - August 2026",
     responsibilities: [
       `Built a Vehicle Management System for managing inventory, tagging, application gateway, alert system, and tracking GPS location analytics supported by a network of 20,000+ GPS-enabled IoT devices.`,
+      `Developed an AI Stop Location Analysis feature utilizing geospatial telemetry data and the DBSCAN unsupervised machine learning algorithm to accurately cluster and identify frequent vehicle stop points.`,
       `Designed and implemented support for 2+ car loan product types within the IoT Vehicle Management System, enabling broader business integration and operational flexibility.`,
       `Handed over ownership of 4+ production service modules, including IoT Alert System, Traccar Gateway, and others, following the resignation of the technical lead, ensuring uninterrupted operations and continued feature development.`,
       `Identified a critical vulnerability in the Device Acceptance App authentication system, preventing the company from losing IDR 9 million per month.`,
-      `Configured and optimized an IoT server supporting multiple GPS protocols, including GT06 and H02.`,
       `Identified and applied a more cost-efficient FCM notification delivery solution, reducing monthly operational costs by approximately IDR 4 million.`,
-      `Developed and tested core marketplace features supporting Moladin.com's transition from a used-car marketplace to a new-car marketplace, contributing to the successful launch of a platform offering 400+ new car models.`
+      `Developed and tested core marketplace features supporting Moladin.com's transition from a used-car marketplace to a new-car marketplace, contributing to the successful launch of a platform offering 400+ new car models.`,
+      `Received 6 LinkedIn recommendations from the engineering team, including 3 Tech Leads, a senior colleague, and two peers, recognizing my technical contributions, ownership, and collaboration.`
     ],
   },
   {
