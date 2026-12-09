@@ -944,18 +944,21 @@
         "likes": 2
     },
     {
-        "projectId": 24,
-        "title": "The Heroes API",
-        "details": "Django-based REST API designed for user management and external data integration, featuring core functionalities such as JWT-authenticated user registration, login, and profile editing. It incorporates a unique referral system and a search feature that allows users to find others by name or fetch randomized, Redis-cached data for League of Legends champions via an external JSON endpoint. Developed to be containerized using Docker, the system relies on a MySQL database for persistent storage and a Redis instance to optimize performance through efficient data caching.",
+        "projectId": 25,
+        "title": "AI Stop Location Analysis",
+        "details": "AI Stop Location Analysis in a Vehicle Management System is an automated tool that analyzes raw GPS tracking data from a vehicle to identify the exact locations where the car frequently parks or stops for long periods. Instead of forcing staff to manually review thousands of map logs, the AI groups dense clusters of stationary GPS signals to pinpoint everyday hotspots—such as a home, workplace, or favorite hangout spot. For financing and leasing companies, this feature is especially useful for tracking which common locations a car debtor regularly visits, making it much easier to locate and recover the vehicle if payments are missed or overdue.",
         "skills": [
             {
                 "skill": "Python"
             },
             {
-                "skill": "Django"
+                "skill": "DBSCAN"
             },
             {
-                "skill": "Redis"
+                "skill": "AI"
+            },
+            {
+                "skill": "Internet of Things (IoT)"
             },
             {
                 "skill": "REST API"
@@ -963,22 +966,14 @@
         ],
         "images": [
             {
-                "picture": "The Heroes API/1.jpg",
-                "desc": "Controller Service Repository Pattern Diagram"
-            },
-            {
-                "picture": "The Heroes API/2.jpg",
-                "desc": "Search Hero"
-            },
-            {
-                "picture": "The Heroes API/3.jpg",
-                "desc": "Find User"
+                "picture": "AI Stop Location Analysis/1.jpg",
+                "desc": "AI Stop Location Analysis Conceptual"
             }
         ],
-        "publicationLink": "https://github.com/chrisprojs/the-heroes-api",
+        "publicationLink": "https://moladin.com/",
         "authors": [
             {
-                "author": "Christian Antonius Anggaresta"
+                "author": "Smart Tech Team Moladin"
             }
         ],
         "likes": 1
