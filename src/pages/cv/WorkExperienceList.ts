@@ -6,12 +6,12 @@ export const WorkExperienceList = [
     responsibilities: [
       `Architect a payment solution to process around IDR 1T+ in monthly transactions and reduce finance team workload from manual payment checking into semi-automated payment checking.`,
       `Hold cross-functional discussions with Finance and Business Process teams to map core business requirements and align operational expectations.`,
-      `Ensure security compliance with Indonesian regulatory frameworks while maintaining alignment with Geneva security standards.`
+      `Ensure security compliance with Indonesian regulatory frameworks while maintaining alignment with GDPR and ISO 27001 standards.`
     ],
   },
   {
     company: "Moladin",
-    position: "Fullstack Engineer Intern | IoT Team",
+    position: "Fullstack Engineer | AIoT Team",
     duration: "September 2025 - August 2026",
     responsibilities: [
       `Built a Vehicle Management System for managing inventory, tagging, application gateway, alert system, and tracking GPS location analytics supported by a network of 20,000+ GPS-enabled IoT devices.`,
@@ -26,7 +26,7 @@ export const WorkExperienceList = [
   },
   {
     company: "99 Group",
-    position: "Backend Engineer Intern",
+    position: "Backend Engineer",
     duration: "February 2025 - May 2025",
     responsibilities: [
       `Architected scalable and high-performance microservice APIs for a property e-commerce platform using Go, gRPC, and GraphQL, achieving over 200% improvement in response time compared to the previous monolith architecture.`,
